@@ -6,16 +6,25 @@
 
 **非官方工具，与暴雪娱乐无关。** 《魔兽世界》是暴雪娱乐的商标。
 
-手机上的冒险行囊不上 Google Play，安装包（APK）由作者直接发：国内玩家进 QQ 群 **1033497104**，海外玩家进 Discord 服务器 https://discord.gg/CPKjbhHGW4 。有问题、有想法也在这两处说。登录谷歌对所有谷歌账号开放。iPhone 上只有国内版：安装包（ipa）也在 QQ 群里，要用你自己的 Apple ID 签名后安装，步骤见 [iPhone 版安装教程](IPHONE.md)。
+手机上的冒险行囊不上 Google Play，安装包由作者直接发。安卓的安装包（APK）在本页的 **Releases** 里，见下面的“下载”；QQ 群 **1033497104**（国内玩家）和 Discord 服务器 https://discord.gg/CPKjbhHGW4 （海外玩家）里也有，有问题、有想法在这两处说。登录谷歌对所有谷歌账号开放。iPhone 上只有国内版：安装包（ipa）在 QQ 群里，要用你自己的 Apple ID 签名后安装，步骤见 [iPhone 版安装教程](IPHONE.md)。
 
 ## 下载
 
-在本页右边的 **Releases** 里下载最新的版本：
+都在本页右边的 **Releases** 里。
+
+**电脑端 WowPocket**：标着 **Latest** 的那个发布。
 
 - Mac（Apple 芯片）：`WowPocket-版本号-macos-arm64.zip`
 - Windows（64 位）：`WowPocket-版本号-windows-x64.zip`
 
 安装包里附了 WowPocket 用到的开源软件的许可声明（`THIRD-PARTY-NOTICES.txt`）。
+
+**手机上的冒险行囊（安卓）**：名字里带“（安卓）”的那个发布。它不标 Latest，要在发布列表里往下找，或者点[只看手机的发布](https://github.com/BaronCyrus/adventurers-pouch/releases?q=%E5%AE%89%E5%8D%93)。
+
+- 国内玩家（用坚果云同步）：`AdventurersPouch-cn-版本号.apk`
+- 海外玩家（用 Google Drive 同步）：`AdventurersPouch-direct-版本号.apk`
+
+两个是不同的 App，各装各的；装在同一种的旧版本上面，手机上原来的东西都留着。
 
 ## 安装
 
@@ -34,9 +43,11 @@
 
 0.14.0 起，在 WowPocket 窗口最下面的“关于”里点“检查更新”；有新版本就点“更新到 … 并重新打开”，WowPocket 会自己下载、核对、换上，再重新打开。Mac 上要先把 WowPocket 拖进“应用程序”、从那里打开：直接在“下载”里打开的那份，macOS 把它放在一个只读的临时位置运行，换不了。点了才会连 GitHub，GitHub 会看到你的 IP 地址和 WowPocket 的版本号。0.13.2 和更早的版本没有这个按钮，要像第一次那样从这里手动下载。
 
+手机上的冒险行囊（安卓）0.41.0 起，在设置里“语言”下面的“更新”一栏点“检查更新”；有新版本就点“下载”，下完点“安装”，剩下的在系统的安装界面里确认（第一次系统会让你允许冒险行囊安装应用），装完在系统的界面上点“打开”。点了才会连 GitHub，GitHub 会看到你的 IP 地址和 App 的版本号。0.40.0 和更早的版本没有这一栏，要从这里手动下载一次。iPhone 版只告诉你有没有新版本，新的安装包还是在 QQ 群里拿。
+
 ## 隐私
 
-角色数据只存在你自己的 Google Drive 里只有这个应用能看的文件夹，或者你坚果云里的 WowPocket 文件夹，没有我们的服务器。详见[隐私政策](PRIVACY.md)。插件读游戏给插件的信息，不发消息、不替你操作；只有你在幻化师那里点它的“冒险行囊”按钮时，它才把手机上存的幻化方案写成一个叫“冒险行囊”的自定义套装、填进幻化窗口，生效（花金币）还是点游戏自己的保存按钮。
+角色数据只存在你自己的 Google Drive 里只有这个应用能看的文件夹，或者你坚果云里的 WowPocket 文件夹；手机 App 和电脑端都不经过我们的服务器。详见[隐私政策](PRIVACY.md)。插件读游戏给插件的信息，不发消息、不替你操作；只有你在幻化师那里点它的“冒险行囊”按钮时，它才把手机上存的幻化方案写成一个叫“冒险行囊”的自定义套装、填进幻化窗口，生效（花金币）还是点游戏自己的保存按钮。
 
 ---
 
@@ -46,16 +57,25 @@ Adventurer’s Pouch is a fan-made phone companion for World of Warcraft: Infini
 
 **Unofficial; not affiliated with Blizzard Entertainment.** World of Warcraft is a trademark of Blizzard Entertainment.
 
-Adventurer’s Pouch is not on Google Play: its author hands out the APK directly, on the Discord server https://discord.gg/CPKjbhHGW4 (or in the QQ group **1033497104** for players in China). Ask questions and share ideas there too. Signing in to Google is open to every Google account. On the iPhone there is the version for China alone: its ipa is in the QQ group too, and you sign it with your own Apple ID to install it; see the [iPhone install guide](IPHONE.md) (in Chinese).
+Adventurer’s Pouch is not on Google Play: its author hands out the packages directly. The Android packages (APK) are under **Releases** on this page, see Download below; they are also on the Discord server https://discord.gg/CPKjbhHGW4 (and in the QQ group **1033497104** for players in China), where you can ask questions and share ideas. Signing in to Google is open to every Google account. On the iPhone there is the version for China alone: its ipa is in the QQ group, and you sign it with your own Apple ID to install it; see the [iPhone install guide](IPHONE.md) (in Chinese).
 
 ## Download
 
-Get the latest version under **Releases** on the right of this page:
+Everything is under **Releases** on the right of this page.
+
+**WowPocket for your computer** is in the release marked **Latest**.
 
 - Mac (Apple silicon): `WowPocket-version-macos-arm64.zip`
 - Windows (64-bit): `WowPocket-version-windows-x64.zip`
 
 Each package carries the licences and notices of the open-source software WowPocket uses (`THIRD-PARTY-NOTICES.txt`).
+
+**Adventurer’s Pouch for Android** is in the release whose name ends in “(Android)”. It is never the one marked Latest, so look down the list of releases, or open [the phone releases alone](https://github.com/BaronCyrus/adventurers-pouch/releases?q=Android).
+
+- International (syncs through Google Drive): `AdventurersPouch-direct-version.apk`
+- For players in China (syncs through Jianguoyun): `AdventurersPouch-cn-version.apk`
+
+They are two separate apps; installed over an earlier version of the same kind, everything on the phone stays.
 
 ## Install
 
@@ -74,6 +94,8 @@ Each package carries the licences and notices of the open-source software WowPoc
 
 From 0.14.0, click Check for updates under About at the bottom of the WowPocket window; when there is a new version, click Update to … and reopen, and WowPocket downloads it, checks it, puts it in place and opens again. On a Mac, drag WowPocket into Applications first and open it from there: opened straight from Downloads, macOS runs it from a read-only temporary place where it cannot be replaced. GitHub is asked only when you click, and sees your IP address and the WowPocket version. Version 0.13.2 and earlier have no such button: download the new one here by hand, as the first time.
 
+On an Android phone, from Adventurer’s Pouch 0.41.0, tap Check for updates under Updates in the settings, below the languages; when there is a newer version, tap Download, then Install, and confirm on Android’s own install screen (the first time, Android asks you to allow Adventurer’s Pouch to install apps); when it is done, tap Open on that screen. GitHub is asked only when you tap, and sees your IP address and the app’s version. Version 0.40.0 and earlier have no such row: download the new package here by hand once. The iPhone version only tells you whether there is a newer one; its package is still in the QQ group.
+
 ## Privacy
 
-Your characters go only to a folder of your own Google Drive that only this app can see, or to the WowPocket folder of your Jianguoyun; there is no server of ours. See the [privacy policy](PRIVACY.md). The addon reads what the game gives addons, sends no messages and acts for you in nothing; only when you click its Adventurer's Pouch button at a transmogrifier does it write the outfit saved on your phone into a custom set named Adventurer's Pouch and fill it into the transmog window, and it is the game's own save button that applies it (for gold).
+Your characters go only to a folder of your own Google Drive that only this app can see, or to the WowPocket folder of your Jianguoyun; neither the phone app nor WowPocket sends them through a server of ours. See the [privacy policy](PRIVACY.md). The addon reads what the game gives addons, sends no messages and acts for you in nothing; only when you click its Adventurer's Pouch button at a transmogrifier does it write the outfit saved on your phone into a custom set named Adventurer's Pouch and fill it into the transmog window, and it is the game's own save button that applies it (for gold).
