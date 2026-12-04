@@ -2,17 +2,17 @@
 
 [English below](#privacy-policy--adventurers-pouch-and-wowpocket)
 
-生效日期：2026-11-05
+生效日期：2026-12-04
 
 冒险行囊（Adventurer’s Pouch）是个人开发者 BaronCyrus 做的《魔兽世界：无限》非官方手机伴侣 App。它要配合电脑上的 WowPocket 和 WowPocket 装进游戏的插件一起用。这份政策写的是这三样东西会碰到哪些数据、数据放在哪里、怎么删掉。
 
 冒险行囊不在 Google Play 上，安装包（APK）由作者直接发，有两个版本：海外版经你自己的 Google Drive 把角色数据传到手机，国内版经你自己的坚果云传。电脑上的 WowPocket 两种都能用，你选哪个就用哪个。iPhone 上只有国内版，也不在 App Store 上：安装包（ipa）由作者直接发，不带苹果的签名，你用自己的 Apple ID 签名后安装。
 
-**简单说**：你的角色数据只存在四个地方：你自己的电脑、你自己的 Google Drive 或坚果云、你自己的手机。我们没有服务器，收不到也不保存你的任何数据。没有广告，也没有统计分析。
+手机 App 和电脑端通过你自己的 Google Drive 或坚果云直接同步角色数据。数据保存在你的设备和你选的云盘上。网页版使用坚果云时，凭据和同步文件会经作者的美国服务器转发，详见[网页版隐私说明](https://baroncyrus.github.io/WowPocket/privacy.html)。冒险行囊没有广告或统计分析。
 
 ## 碰到哪些数据
 
-**游戏角色的数据**：角色名、服务器名、等级、种族、职业、装备、属性、金币、天赋，以及装备的耐久和附魔。插件在游戏里读到这些，游戏把它们写进你电脑上的插件存档。WowPocket 把存档上传到你选的地方：
+**游戏角色的数据**：角色名、服务器名、游戏给角色的编号（GUID，用来在服务器改名以后认出同一个角色）、等级、种族、职业、装备、属性、金币、天赋，以及装备的耐久和附魔。插件在游戏里读到这些，游戏把它们写进你电脑上的插件存档。WowPocket 把存档上传到你选的地方：
 - Google Drive：放在一个隐藏的文件夹里。Google 叫它“应用数据文件夹”，只有这个应用能访问，你在云盘里看不到。
 - 坚果云：放在 WowPocket 文件夹里，你在坚果云里看得见。
 
@@ -42,7 +42,7 @@
 
 ## 不做的事
 
-- 不把你的数据传到我们这里：我们没有服务器。
+- 手机 App、电脑端和游戏内插件均不把角色数据发给作者。
 - 不出售、不出租、不分享你的数据。
 - 不放广告，不做统计分析，不跟踪你在别的 App 或网站上的行为。
 - 不拿你的数据训练任何人工智能模型。
@@ -56,10 +56,10 @@
 - **Google**：用 Google Drive 时，Google Drive 存你的角色数据，Google Play 服务负责授权。这些服务适用 [Google 隐私权政策](https://policies.google.com/privacy)。
 - **坚果云**：用坚果云时，你的坚果云存你的角色数据，适用坚果云的隐私政策。
 - **Apple**：iPhone 的安装包用你自己的 Apple ID 签名，在 Apple 和你选的签名工具那里完成，冒险行囊碰不到你的 Apple ID；这一步适用 Apple 和签名工具各自的隐私政策。
-- **暴雪的下载服务器**：手机要画一个角色的 3D 人物和装备时，冒险行囊从暴雪的下载服务器（国内版先从网易为暴雪运营的国服下载服务器）下载这个角色要的游戏文件，存在手机上，下次不再下载。请求里只有要哪个文件，没有你的角色、账号或任何个人信息；暴雪（或网易）会看到你的 IP 地址和下载了哪些文件，适用它们各自的隐私政策。
+- **暴雪的下载服务器**：手机要画一个角色的 3D 人物和装备、木桩页上它的法术的光效时，冒险行囊从暴雪的下载服务器（国内版先从网易为暴雪运营的国服下载服务器）下载这个角色要的游戏文件，存在手机上，下次不再下载。请求里只有要哪个文件，没有你的角色、账号或任何个人信息；暴雪（或网易）会看到你的 IP 地址和下载了哪些文件，适用它们各自的隐私政策。
 - **微信、支付宝**：国内版和海外版扫码的打赏在它们那里完成，适用它们各自的隐私政策。
 - **Ko-fi**：海外版在 Ko-fi 上的打赏在那里完成，适用 Ko-fi 的隐私政策。
-- **GitHub**：在 App 里点“在手机上打开下载页”或“隐私政策”，会用浏览器打开 GitHub 上的页面，那里适用 GitHub 的隐私声明。在 WowPocket 窗口里点“检查更新”，WowPocket 会连 GitHub（api.github.com 和它放下载文件的服务器）查最新的版本号，你点了更新才下载新版本的安装包；GitHub 会看到你的 IP 地址、WowPocket 的版本号和下载的是哪个系统的安装包，适用 GitHub 的隐私声明。不点就不连。
+- **GitHub**：在 App 里点“在手机上打开下载页”或“隐私政策”，会用浏览器打开 GitHub 上的页面，那里适用 GitHub 的隐私声明。在 WowPocket 窗口里点“检查更新”，WowPocket 会连 GitHub（api.github.com 和它放下载文件的服务器）查最新的版本号，你点了更新才下载新版本的安装包；GitHub 会看到你的 IP 地址、WowPocket 的版本号和下载的是哪个系统的安装包，适用 GitHub 的隐私声明。不点就不连。手机 App（不经应用商店安装的安卓版和 iPhone 版）的设置里也有“检查更新”：点了，App 连 GitHub 的同一处查手机版的最新版本号；安卓版在你点了“下载”以后才下载新版本的安装包，下好交给系统的安装界面，由你在那里确认；iPhone 版只告诉你有没有新版本，不下载。GitHub 同样会看到你的 IP 地址、App 的版本号和下载的是哪一种安装包。不点就不连。
 - **Discord**：在 App 设置里点“在 Discord 上反馈问题和建议”，或在 WowPocket 窗口里点“在 Discord 上反馈”，会用浏览器打开冒险行囊的 Discord 服务器（国内版没有）。冒险行囊和 WowPocket 自己不连 Discord。你在服务器里发的内容和你的 Discord 用户名由 Discord 保管，服务器里的人都看得到，适用 Discord 的隐私政策；我们只拿它来回答问题、改进 App。
 - **QQ**：国内版的设置里和 WowPocket 窗口里写着冒险行囊的 QQ 群号，点了只是把群号复制到剪贴板，冒险行囊和 WowPocket 自己不连 QQ。你在群里发的内容和你的 QQ 资料由腾讯保管，群里的人都看得到，适用 QQ 的隐私政策；我们只拿它来回答问题、改进 App。
 
@@ -96,17 +96,17 @@ codiee.zane@gmail.com
 
 # Privacy policy · Adventurer’s Pouch and WowPocket
 
-Effective: 5 November 2026
+Effective: 4 December 2026
 
 Adventurer’s Pouch is an unofficial companion app for World of Warcraft: Infinite, made by an individual developer, BaronCyrus. It works with WowPocket on your computer and the addon WowPocket installs in the game. This policy says what data these three touch, where that data is kept and how to delete it.
 
 Adventurer’s Pouch is not on Google Play: its author hands out the APK directly, in two versions. The international version carries your character data to the phone through your own Google Drive; the version for China carries it through your own Jianguoyun (坚果云). WowPocket on your computer works with either; you pick one. On the iPhone there is the version for China alone, and it is not on the App Store either: its author hands out the ipa directly, without Apple’s signature, and you sign it with your own Apple ID to install it.
 
-**In short**: your character data is kept in only four places: your own computer, your own Google Drive or Jianguoyun, and your own phone. We have no server, so we neither receive nor keep any of your data. There are no ads and no analytics.
+The mobile app and desktop sync app exchange character data directly through your own Google Drive or Jianguoyun. The data stays on your devices and in your chosen drive. When you use Jianguoyun in the web version, the author’s US server forwards credentials and sync documents. See the [website privacy notice](https://baroncyrus.github.io/WowPocket/privacy.html). The companion has no ads or analytics.
 
 ## What data they touch
 
-**Your game characters**: character name, realm, level, race, class, equipment, stats, gold and talents, plus the durability and enchantments of your gear. The addon reads these in the game, and the game writes them to the addon’s saved file on your computer. WowPocket uploads that file to the place you picked:
+**Your game characters**: character name, realm, the number the game gives the character (its GUID, to know the same character again after a realm is renamed), level, race, class, equipment, stats, gold and talents, plus the durability and enchantments of your gear. The addon reads these in the game, and the game writes them to the addon’s saved file on your computer. WowPocket uploads that file to the place you picked:
 - Google Drive: a hidden folder. Google calls it the app data folder: only this app can reach it, and it does not show in your Drive.
 - Jianguoyun: the WowPocket folder, which you see among your files there.
 
@@ -136,7 +136,7 @@ The phone app then downloads the file to your phone to show you your characters.
 
 ## What they never do
 
-- Send your data to us: we have no server.
+- Send character data from the mobile app, desktop app or in-game addon to the author.
 - Sell, rent or share your data.
 - Show ads, run analytics, or track what you do in other apps or on other websites.
 - Use your data to train any AI model.
@@ -150,10 +150,10 @@ Adventurer’s Pouch’s and WowPocket’s use and transfer to any other app of 
 - **Google**: with Google Drive, Google Drive keeps your character data and Google Play services handles the sign-in. The [Google Privacy Policy](https://policies.google.com/privacy) applies to these services.
 - **Jianguoyun**: with Jianguoyun, your Jianguoyun keeps your character data, and Jianguoyun’s privacy policy applies.
 - **Apple**: the iPhone package is signed with your own Apple ID, through Apple and the signing tool you choose; Adventurer’s Pouch never sees your Apple ID, and Apple’s and the signing tool’s own privacy policies apply to that step.
-- **Blizzard’s download servers**: to draw a character’s 3D figure and gear, the phone app downloads the game files that character needs from Blizzard’s download servers (the version for China first from the download server NetEase runs for Blizzard in China) and keeps them on the phone, so they are not downloaded again. A request names only the file it asks for, with nothing of your characters, your accounts or you; Blizzard (or NetEase) sees your IP address and which files were downloaded, and their own privacy policies apply.
+- **Blizzard’s download servers**: to draw a character’s 3D figure and gear, and the effects of its spells on the dummy page, the phone app downloads the game files that character needs from Blizzard’s download servers (the version for China first from the download server NetEase runs for Blizzard in China) and keeps them on the phone, so they are not downloaded again. A request names only the file it asks for, with nothing of your characters, your accounts or you; Blizzard (or NetEase) sees your IP address and which files were downloaded, and their own privacy policies apply.
 - **WeChat, Alipay**: tips scanned in the version for China or the international version are made in them, and their own privacy policies apply.
 - **Ko-fi**: tips on Ko-fi from the international version are made there, and Ko-fi’s privacy policy applies.
-- **GitHub**: “Open the download page” or “Privacy policy” in the app opens a page on GitHub in your browser, where GitHub’s privacy statement applies. “Check for updates” in the WowPocket window has WowPocket ask GitHub (api.github.com and the servers its downloads come from) for the latest version, and download the new version’s package only when you choose to update; GitHub sees your IP address, the WowPocket version and which system’s package is downloaded, and GitHub’s privacy statement applies. Nothing is asked unless you press it.
+- **GitHub**: “Open the download page” or “Privacy policy” in the app opens a page on GitHub in your browser, where GitHub’s privacy statement applies. “Check for updates” in the WowPocket window has WowPocket ask GitHub (api.github.com and the servers its downloads come from) for the latest version, and download the new version’s package only when you choose to update; GitHub sees your IP address, the WowPocket version and which system’s package is downloaded, and GitHub’s privacy statement applies. Nothing is asked unless you press it. The phone app (the Android app installed from its package rather than from a store, and the iPhone app) has “Check for updates” in its settings too: when you tap it, the app asks the same place at GitHub for the phone app’s latest version; the Android app downloads the new version’s package only after you tap “Download”, and hands it to the system’s installer, where you confirm; the iPhone app only tells you whether there is a newer version and downloads nothing. GitHub likewise sees your IP address, the app’s version and which kind of package is downloaded. Nothing is asked unless you tap it.
 - **Discord**: “Send feedback on Discord” in the app’s settings, or “Feedback on Discord” in the WowPocket window, opens the Adventurer’s Pouch Discord server in your browser (not in the version for China). Adventurer’s Pouch and WowPocket do not connect to Discord themselves. What you post there and your Discord username are kept by Discord and seen by the people on the server, and Discord’s privacy policy applies; we use them only to answer you and improve the app.
 - **QQ**: the settings of the version for China and the WowPocket window show the Adventurer’s Pouch QQ group’s number; tapping it only copies the number to your clipboard, and Adventurer’s Pouch and WowPocket do not connect to QQ themselves. What you post in the group and your QQ profile are kept by Tencent and seen by the people in the group, and QQ’s privacy policy applies; we use them only to answer you and improve the app.
 
