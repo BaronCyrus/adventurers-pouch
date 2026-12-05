@@ -2,7 +2,7 @@
 
 [English below](#privacy-policy--adventurers-pouch-and-wowpocket)
 
-生效日期：2026-12-04
+生效日期：2026-12-05
 
 冒险行囊（Adventurer’s Pouch）是个人开发者 BaronCyrus 做的《魔兽世界：无限》非官方手机伴侣 App。它要配合电脑上的 WowPocket 和 WowPocket 装进游戏的插件一起用。这份政策写的是这三样东西会碰到哪些数据、数据放在哪里、怎么删掉。
 
@@ -12,7 +12,7 @@
 
 ## 碰到哪些数据
 
-**游戏角色的数据**：角色名、服务器名、游戏给角色的编号（GUID，用来在服务器改名以后认出同一个角色）、等级、种族、职业、装备、属性、金币、天赋，以及装备的耐久和附魔。插件在游戏里读到这些，游戏把它们写进你电脑上的插件存档。WowPocket 把存档上传到你选的地方：
+**游戏角色的数据**：角色名、服务器名、游戏给角色的编号（GUID，用来在服务器改名以后认出同一个角色）、等级、种族、职业、装备、属性、金币、天赋、各阵营的声望、技能（专业）的等级，以及装备的耐久和附魔。插件在游戏里读到这些，游戏把它们写进你电脑上的插件存档。WowPocket 把存档上传到你选的地方：
 - Google Drive：放在一个隐藏的文件夹里。Google 叫它“应用数据文件夹”，只有这个应用能访问，你在云盘里看不到。
 - 坚果云：放在 WowPocket 文件夹里，你在坚果云里看得见。
 
@@ -96,7 +96,7 @@ codiee.zane@gmail.com
 
 # Privacy policy · Adventurer’s Pouch and WowPocket
 
-Effective: 4 December 2026
+Effective: 5 December 2026
 
 Adventurer’s Pouch is an unofficial companion app for World of Warcraft: Infinite, made by an individual developer, BaronCyrus. It works with WowPocket on your computer and the addon WowPocket installs in the game. This policy says what data these three touch, where that data is kept and how to delete it.
 
@@ -106,7 +106,7 @@ The mobile app and desktop sync app exchange character data directly through you
 
 ## What data they touch
 
-**Your game characters**: character name, realm, the number the game gives the character (its GUID, to know the same character again after a realm is renamed), level, race, class, equipment, stats, gold and talents, plus the durability and enchantments of your gear. The addon reads these in the game, and the game writes them to the addon’s saved file on your computer. WowPocket uploads that file to the place you picked:
+**Your game characters**: character name, realm, the number the game gives the character (its GUID, to know the same character again after a realm is renamed), level, race, class, equipment, stats, gold, talents, reputations and the ranks of skills (professions), plus the durability and enchantments of your gear. The addon reads these in the game, and the game writes them to the addon’s saved file on your computer. WowPocket uploads that file to the place you picked:
 - Google Drive: a hidden folder. Google calls it the app data folder: only this app can reach it, and it does not show in your Drive.
 - Jianguoyun: the WowPocket folder, which you see among your files there.
 
