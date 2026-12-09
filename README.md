@@ -2,11 +2,11 @@
 
 [English below](#adventurers-pouch--wowpocket-for-your-computer)
 
-冒险行囊是《魔兽世界：无限》玩家自己做的手机伴侣 App：在手机上看你的角色面板、装备说明、天赋和副本掉落。它要配合电脑上的 **WowPocket** 用：WowPocket 找到你的游戏，装好记录角色的插件；你退出游戏后，它把角色传到你自己的 Google Drive 或坚果云（国内玩家用这个），手机再从那里取。
+冒险行囊是《魔兽世界：无限》玩家自己做的手机伴侣 App：在手机上看你的角色面板、装备说明、天赋和副本掉落。它要配合电脑上的 **WowPocket** 用：WowPocket 找到你的游戏，装好记录角色的插件；你退出游戏后，它把角色传到你自己的 Google Drive 或坚果云（用坚果云的玩家用这个），手机再从那里取。
 
 **非官方工具，与暴雪娱乐无关。** 《魔兽世界》是暴雪娱乐的商标。
 
-手机上的冒险行囊不上 Google Play，安装包由作者直接发。安卓的安装包（APK）在本页的 **Releases** 里，见下面的“下载”；QQ 群 **1033497104**（国内玩家）和 Discord 服务器 https://discord.gg/CPKjbhHGW4 （海外玩家）里也有，有问题、有想法在这两处说。登录谷歌对所有谷歌账号开放。iPhone 上只有国内版：安装包（ipa）在 QQ 群里，要用你自己的 Apple ID 签名后安装，步骤见 [iPhone 版安装教程](IPHONE.md)。
+手机上的冒险行囊不上 Google Play，安装包由作者直接发。安卓的安装包（APK）在本页的 **Releases** 里，见下面的“下载”；QQ 群 **1033497104**（用坚果云的玩家）和 Discord 服务器 https://discord.gg/CPKjbhHGW4 （用 Google Drive 的玩家）里也有，有问题、有想法在这两处说。登录谷歌对所有谷歌账号开放。iPhone 上只有坚果云版：安装包（ipa）在 QQ 群里，要用你自己的 Apple ID 签名后安装，步骤见 [iPhone 版安装教程](IPHONE.md)。
 
 ## 下载
 
@@ -21,8 +21,8 @@
 
 **手机上的冒险行囊（安卓）**：名字里带“（安卓）”的那个发布。它不标 Latest，要在发布列表里往下找，或者点[只看手机的发布](https://github.com/BaronCyrus/adventurers-pouch/releases?q=%E5%AE%89%E5%8D%93)。
 
-- 国内玩家（用坚果云同步）：`AdventurersPouch-cn-版本号.apk`
-- 海外玩家（用 Google Drive 同步）：`AdventurersPouch-direct-版本号.apk`
+- 用坚果云同步：`AdventurersPouch-cn-版本号.apk`
+- 用 Google Drive 同步：`AdventurersPouch-direct-版本号.apk`
 
 两个是不同的 App，各装各的；装在同一种的旧版本上面，手机上原来的东西都留着。
 
@@ -35,7 +35,7 @@
 ## 用法
 
 1. 打开 WowPocket，它会找到游戏并装好插件。
-2. 在 WowPocket 里登录谷歌账号，用和手机上一样的账号；国内玩家在“同步到”里选坚果云，填坚果云账号和应用密码。可以开“开机自动运行”，以后不用手动打开。
+2. 在 WowPocket 里登录谷歌账号，用和手机上一样的账号；用坚果云的玩家在“同步到”里选坚果云，填坚果云账号和应用密码。可以开“开机自动运行”，以后不用手动打开。
 3. 进游戏玩一会儿再退出，WowPocket 会自己上传。
 4. 在手机上打开冒险行囊，它会自己取；也可以在“切换”里点同步。
 

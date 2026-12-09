@@ -1,6 +1,6 @@
 # 冒险行囊 iPhone 版安装教程
 
-冒险行囊不在 App Store 上。iPhone 版的安装包（ipa）没有苹果的签名，要你在电脑上用自己的 Apple ID 给它签名，再装进手机。不用越狱，也不花钱。iPhone 版只有国内版，用你自己的坚果云同步，要 iOS 15 或更新的系统。
+冒险行囊不在 App Store 上。iPhone 版的安装包（ipa）没有苹果的签名，要你在电脑上用自己的 Apple ID 给它签名，再装进手机。不用越狱，也不花钱。iPhone 版只有坚果云版，用你自己的坚果云同步，要 iOS 15 或更新的系统。
 
 ## 先知道这几件事
 
@@ -35,7 +35,7 @@
 3. 把 ipa 拖进 Sideloadly 的窗口，在 Apple account 一栏填你的 Apple ID，点 Start，按提示输入密码，开了双重认证的再输入验证码。
 4. 提示 Done 就装好了。
 
-高级选项里的 Bundle ID（包名）最好别动。非改不可的话，只在最后加一段，比如 `com.baroncyrus.adventurerspouch.cn.abc`，别删掉 `.cn` 这一段，不然 App 认不出自己是国内版。
+高级选项里的 Bundle ID（包名）最好别动。非改不可的话，只在最后加一段，比如 `com.baroncyrus.adventurerspouch.cn.abc`，别删掉 `.cn` 这一段，不然 App 认不出自己是坚果云版。
 
 ## 第一次打开之前，在 iPhone 上做两件事
 

@@ -2,21 +2,23 @@
 
 [English below](#privacy-policy--adventurers-pouch-and-wowpocket)
 
-生效日期：2026-12-05
+生效日期：2026-12-08
 
 冒险行囊（Adventurer’s Pouch）是个人开发者 BaronCyrus 做的《魔兽世界：无限》非官方手机伴侣 App。它要配合电脑上的 WowPocket 和 WowPocket 装进游戏的插件一起用。这份政策写的是这三样东西会碰到哪些数据、数据放在哪里、怎么删掉。
 
-冒险行囊不在 Google Play 上，安装包（APK）由作者直接发，有两个版本：海外版经你自己的 Google Drive 把角色数据传到手机，国内版经你自己的坚果云传。电脑上的 WowPocket 两种都能用，你选哪个就用哪个。iPhone 上只有国内版，也不在 App Store 上：安装包（ipa）由作者直接发，不带苹果的签名，你用自己的 Apple ID 签名后安装。
+冒险行囊不在 Google Play 上，安装包（APK）由作者直接发，有两个版本：直装版经你自己的 Google Drive 把角色数据传到手机，坚果云版经你自己的坚果云传。电脑上的 WowPocket 两种都能用，你选哪个就用哪个。iPhone 上只有坚果云版，也不在 App Store 上：安装包（ipa）由作者直接发，不带苹果的签名，你用自己的 Apple ID 签名后安装。
 
 手机 App 和电脑端通过你自己的 Google Drive 或坚果云直接同步角色数据。数据保存在你的设备和你选的云盘上。网页版使用坚果云时，凭据和同步文件会经作者的美国服务器转发，详见[网页版隐私说明](https://baroncyrus.github.io/WowPocket/privacy.html)。冒险行囊没有广告或统计分析。
 
 ## 碰到哪些数据
 
-**游戏角色的数据**：角色名、服务器名、游戏给角色的编号（GUID，用来在服务器改名以后认出同一个角色）、等级、种族、职业、装备、属性、金币、天赋、各阵营的声望、技能（专业）的等级，以及装备的耐久和附魔。插件在游戏里读到这些，游戏把它们写进你电脑上的插件存档。WowPocket 把存档上传到你选的地方：
+**游戏角色的数据**：角色名、服务器名、游戏给角色的编号（GUID，用来在服务器改名以后认出同一个角色）、等级、种族、职业、装备、属性、金币、天赋、各阵营的声望、技能（专业、武器）的等级，货币、PvP 军衔，做过的任务和任务日志里的任务，以及装备的耐久和附魔。插件在游戏里读到这些，游戏把它们写进你电脑上的插件存档。WowPocket 把存档上传到你选的地方：
 - Google Drive：放在一个隐藏的文件夹里。Google 叫它“应用数据文件夹”，只有这个应用能访问，你在云盘里看不到。
 - 坚果云：放在 WowPocket 文件夹里，你在坚果云里看得见。
 
 手机 App 再从那里下载到手机上，用来显示你的角色。插件只读游戏开放给插件的信息，游戏标成保密的数值不存也不传。
+
+**拍卖行的价格**：你在拍卖行窗口上点插件的“记拍卖价格”按钮，或者别的插件做整场扫描时，插件把游戏给的整个拍卖行列表里每种物品的最低单价、中间价和在售数量记下来，连同服务器、阵营和记录时间，和角色的数据一起存进插件存档、照上面那样上传，手机在物品说明里显示。卖家和出价的人不记。
 
 **谷歌账号的授权**（用 Google Drive 时）：你在谷歌自己的页面上登录、点同意，我们碰不到你的密码。申请的权限只有一项：读写上面说的那个隐藏文件夹。你云盘里的其他文件，冒险行囊和 WowPocket 都看不到。
 - 电脑上：谷歌给的授权凭据和你登录的账号邮箱，存在你电脑上 WowPocket 的数据文件夹里，只有你本人的系统账号能读。存邮箱是为了在窗口里告诉你登录的是哪个账号。
@@ -37,8 +39,8 @@
 **系统备份和换机**：冒险行囊在手机上存的东西（设置、天赋和幻化方案、坚果云的账号和应用密码、角色数据、下载的游戏文件）都不进手机的系统备份：安卓上不进谷歌的备份，也不跟着系统的换机迁移到新手机；iPhone 上不进 iCloud 云备份。iPhone 系统给 App 的设置文件里只有 Unity 引擎自己生成的三个随机编号，会跟着备份，不含你的任何信息。手机厂商自己的备份和换机工具认不认安卓的这个设置，我们核实不了。0.33.1 以前的安卓版没有关掉系统备份，开着谷歌备份的手机上，谷歌那边可能还留着一份以前的。换手机以后在 App 里重新登录、同步一次，角色数据就回来了；天赋方案和幻化页存的方案要重新存。
 
 **打赏**：打不打赏，App 的功能都一样。
-- 国内版：用微信或支付宝扫作者的码，付款在微信或支付宝里完成，冒险行囊不经手。微信、支付宝会按它们自己的规矩告诉作者谁付了多少（比如微信昵称）。
-- 海外版：可以点“在 Ko-fi 上打赏”，用手机浏览器打开作者的 Ko-fi 页面，付款在 Ko-fi 那里完成；也可以扫作者的微信、支付宝码，同上。冒险行囊不经手。
+- 坚果云版：用微信或支付宝扫作者的码，付款在微信或支付宝里完成，冒险行囊不经手。微信、支付宝会按它们自己的规矩告诉作者谁付了多少（比如微信昵称）。
+- 直装版：可以点“在 Ko-fi 上打赏”，用手机浏览器打开作者的 Ko-fi 页面，付款在 Ko-fi 那里完成；也可以扫作者的微信、支付宝码，同上。冒险行囊不经手。
 
 ## 不做的事
 
@@ -56,16 +58,16 @@
 - **Google**：用 Google Drive 时，Google Drive 存你的角色数据，Google Play 服务负责授权。这些服务适用 [Google 隐私权政策](https://policies.google.com/privacy)。
 - **坚果云**：用坚果云时，你的坚果云存你的角色数据，适用坚果云的隐私政策。
 - **Apple**：iPhone 的安装包用你自己的 Apple ID 签名，在 Apple 和你选的签名工具那里完成，冒险行囊碰不到你的 Apple ID；这一步适用 Apple 和签名工具各自的隐私政策。
-- **暴雪的下载服务器**：手机要画一个角色的 3D 人物和装备、木桩页上它的法术的光效时，冒险行囊从暴雪的下载服务器（国内版先从网易为暴雪运营的国服下载服务器）下载这个角色要的游戏文件，存在手机上，下次不再下载。请求里只有要哪个文件，没有你的角色、账号或任何个人信息；暴雪（或网易）会看到你的 IP 地址和下载了哪些文件，适用它们各自的隐私政策。
-- **微信、支付宝**：国内版和海外版扫码的打赏在它们那里完成，适用它们各自的隐私政策。
-- **Ko-fi**：海外版在 Ko-fi 上的打赏在那里完成，适用 Ko-fi 的隐私政策。
+- **暴雪的下载服务器**：手机要画一个角色的 3D 人物和装备、木桩页上它的法术的光效时，冒险行囊从暴雪的下载服务器（坚果云版先从网易为暴雪运营的国服下载服务器）下载这个角色要的游戏文件，存在手机上，下次不再下载。请求里只有要哪个文件，没有你的角色、账号或任何个人信息；暴雪（或网易）会看到你的 IP 地址和下载了哪些文件，适用它们各自的隐私政策。
+- **微信、支付宝**：坚果云版和直装版扫码的打赏在它们那里完成，适用它们各自的隐私政策。
+- **Ko-fi**：直装版在 Ko-fi 上的打赏在那里完成，适用 Ko-fi 的隐私政策。
 - **GitHub**：在 App 里点“在手机上打开下载页”或“隐私政策”，会用浏览器打开 GitHub 上的页面，那里适用 GitHub 的隐私声明。在 WowPocket 窗口里点“检查更新”，WowPocket 会连 GitHub（api.github.com 和它放下载文件的服务器）查最新的版本号，你点了更新才下载新版本的安装包；GitHub 会看到你的 IP 地址、WowPocket 的版本号和下载的是哪个系统的安装包，适用 GitHub 的隐私声明。不点就不连。手机 App（不经应用商店安装的安卓版和 iPhone 版）的设置里也有“检查更新”：点了，App 连 GitHub 的同一处查手机版的最新版本号；安卓版在你点了“下载”以后才下载新版本的安装包，下好交给系统的安装界面，由你在那里确认；iPhone 版只告诉你有没有新版本，不下载。GitHub 同样会看到你的 IP 地址、App 的版本号和下载的是哪一种安装包。不点就不连。
-- **Discord**：在 App 设置里点“在 Discord 上反馈问题和建议”，或在 WowPocket 窗口里点“在 Discord 上反馈”，会用浏览器打开冒险行囊的 Discord 服务器（国内版没有）。冒险行囊和 WowPocket 自己不连 Discord。你在服务器里发的内容和你的 Discord 用户名由 Discord 保管，服务器里的人都看得到，适用 Discord 的隐私政策；我们只拿它来回答问题、改进 App。
-- **QQ**：国内版的设置里和 WowPocket 窗口里写着冒险行囊的 QQ 群号，点了只是把群号复制到剪贴板，冒险行囊和 WowPocket 自己不连 QQ。你在群里发的内容和你的 QQ 资料由腾讯保管，群里的人都看得到，适用 QQ 的隐私政策；我们只拿它来回答问题、改进 App。
+- **Discord**：在 App 设置里点“在 Discord 上反馈问题和建议”，或在 WowPocket 窗口里点“在 Discord 上反馈”，会用浏览器打开冒险行囊的 Discord 服务器（坚果云版没有）。冒险行囊和 WowPocket 自己不连 Discord。你在服务器里发的内容和你的 Discord 用户名由 Discord 保管，服务器里的人都看得到，适用 Discord 的隐私政策；我们只拿它来回答问题、改进 App。
+- **QQ**：坚果云版的设置里和 WowPocket 窗口里写着冒险行囊的 QQ 群号，点了只是把群号复制到剪贴板，冒险行囊和 WowPocket 自己不连 QQ。你在群里发的内容和你的 QQ 资料由腾讯保管，群里的人都看得到，适用 QQ 的隐私政策；我们只拿它来回答问题、改进 App。
 
 ## 保留和删除
 
-- **手机**：卸载 App，手机上的数据就全部删掉了。国内版还可以在设置的“坚果云”里点“不用坚果云了”，只删掉手机上的应用密码。
+- **手机**：卸载 App，手机上的数据就全部删掉了。坚果云版还可以在设置的“坚果云”里点“不用坚果云了”，只删掉手机上的应用密码。
 - **Google Drive**：打开网页版 Google Drive → 设置 → 管理应用 → 找到 WowPocket → 选项 → 删除隐藏的应用数据（角色数据和幻化方案都在里面）。
 - **撤销谷歌授权**：在 [Google 账号的第三方关联](https://myaccount.google.com/connections) 里移除 WowPocket。撤销以后电脑和手机都取不到云盘里的数据了。
 - **坚果云**：删掉坚果云里的 WowPocket 文件夹；只想删幻化方案的话，删其中的 `wp-plans.json`。要让应用密码失效，在坚果云的“第三方应用管理”里把它删掉。
@@ -96,7 +98,7 @@ codiee.zane@gmail.com
 
 # Privacy policy · Adventurer’s Pouch and WowPocket
 
-Effective: 5 December 2026
+Effective: 8 December 2026
 
 Adventurer’s Pouch is an unofficial companion app for World of Warcraft: Infinite, made by an individual developer, BaronCyrus. It works with WowPocket on your computer and the addon WowPocket installs in the game. This policy says what data these three touch, where that data is kept and how to delete it.
 
@@ -106,11 +108,13 @@ The mobile app and desktop sync app exchange character data directly through you
 
 ## What data they touch
 
-**Your game characters**: character name, realm, the number the game gives the character (its GUID, to know the same character again after a realm is renamed), level, race, class, equipment, stats, gold, talents, reputations and the ranks of skills (professions), plus the durability and enchantments of your gear. The addon reads these in the game, and the game writes them to the addon’s saved file on your computer. WowPocket uploads that file to the place you picked:
+**Your game characters**: character name, realm, the number the game gives the character (its GUID, to know the same character again after a realm is renamed), level, race, class, equipment, stats, gold, talents, reputations and the ranks of skills (professions, weapons), currencies, PvP rank, the quests done and those in the quest log, plus the durability and enchantments of your gear. The addon reads these in the game, and the game writes them to the addon’s saved file on your computer. WowPocket uploads that file to the place you picked:
 - Google Drive: a hidden folder. Google calls it the app data folder: only this app can reach it, and it does not show in your Drive.
 - Jianguoyun: the WowPocket folder, which you see among your files there.
 
 The phone app then downloads the file to your phone to show you your characters. The addon reads only what the game gives addons, and it neither keeps nor sends values the game marks as secret.
+
+**Auction prices**: when you click the addon’s “Record prices” button at the auction house, or another addon scans the whole auction house, the addon notes each item’s lowest price a unit, its middle price and how many are on sale in the list the game gives, with the realm, the side and when, and keeps them with your characters’ data in its saved file, uploaded as above; the phone app shows them in item descriptions. Who sells or bids is not noted.
 
 **Your Google sign-in** (with Google Drive): you sign in and agree on Google’s own pages, so we never see your password. Only one permission is requested: to read and write that hidden folder. Adventurer’s Pouch and WowPocket cannot see any other file in your Drive.
 - On your computer: Google’s sign-in token and your account’s email address are kept in WowPocket’s data folder on your computer, readable only by your own user account. The email address is kept so the window can show which account you are signed in with.
