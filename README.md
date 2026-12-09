@@ -21,8 +21,10 @@
 
 **手机上的冒险行囊（安卓）**：名字里带“（安卓）”的那个发布。它不标 Latest，要在发布列表里往下找，或者点[只看手机的发布](https://github.com/BaronCyrus/adventurers-pouch/releases?q=%E5%AE%89%E5%8D%93)。
 
-- 用坚果云同步：`AdventurersPouch-cn-版本号.apk`
-- 用 Google Drive 同步：`AdventurersPouch-direct-版本号.apk`
+- 用坚果云同步：`AdventurersPouch-nut-cloud-版本号.apk`
+- 用 Google Drive 同步：`AdventurersPouch-google-cloud-版本号.apk`
+
+0.49.0 及以前的安装包叫 `AdventurersPouch-cn-版本号.apk` 和 `AdventurersPouch-direct-版本号.apk`，是同两个 App。改名以后头两次发布，同一个包会再按旧名字放一份，给旧版 App 的“检查更新”找；自己下载的话选新名字那个就行。
 
 两个是不同的 App，各装各的；装在同一种的旧版本上面，手机上原来的东西都留着。
 
@@ -72,8 +74,10 @@ Each package carries the licences and notices of the open-source software WowPoc
 
 **Adventurer’s Pouch for Android** is in the release whose name ends in “(Android)”. It is never the one marked Latest, so look down the list of releases, or open [the phone releases alone](https://github.com/BaronCyrus/adventurers-pouch/releases?q=Android).
 
-- International (syncs through Google Drive): `AdventurersPouch-direct-version.apk`
-- For players in China (syncs through Jianguoyun): `AdventurersPouch-cn-version.apk`
+- Syncs through Google Drive: `AdventurersPouch-google-cloud-version.apk`
+- Syncs through Jianguoyun: `AdventurersPouch-nut-cloud-version.apk`
+
+Up to 0.49.0 the packages were named `AdventurersPouch-direct-version.apk` and `AdventurersPouch-cn-version.apk`: the same two apps. The first two releases under the new names carry each package under its former name too, for the update check of earlier versions; when you download one yourself, take the one with the new name.
 
 They are two separate apps; installed over an earlier version of the same kind, everything on the phone stays.
 

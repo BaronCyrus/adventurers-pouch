@@ -13,7 +13,7 @@
 
 1. 一台电脑：Windows 或 Mac 都行。
 2. iPhone 的数据线。
-3. 安装包：在 QQ 群（1033497104）的群文件里下载 `AdventurersPouch-cn-版本号.ipa`。
+3. 安装包：在 QQ 群（1033497104）的群文件里下载 `AdventurersPouch-nut-cloud-版本号.ipa`（0.49.0 及以前叫 `AdventurersPouch-cn-版本号.ipa`）。
 4. 一个 Apple ID。
 
 下面两种签名工具，选一个用就行。
@@ -22,7 +22,7 @@
 
 1. 在电脑上安装爱思助手（官网 i4.cn），用数据线连上 iPhone，手机上弹出“要信任此电脑吗”时点“信任”。
 2. 在爱思助手里打开“工具箱”，找到“IPA 签名”。
-3. 点“添加 IPA”，选下载好的 `AdventurersPouch-cn-版本号.ipa`。
+3. 点“添加 IPA”，选下载好的 `AdventurersPouch-nut-cloud-版本号.ipa`。
 4. 选“使用 Apple ID 签名”，登录你的 Apple ID。开了双重认证的，第一次要输入手机上收到的验证码。设备一般会自动选好你连着的这台 iPhone。
 5. 点“开始签名”。签好以后点“打开已签名 IPA 位置”，双击签好的那个 ipa，用爱思助手装到手机上。
 
