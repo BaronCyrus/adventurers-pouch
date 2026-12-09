@@ -24,7 +24,7 @@
 - 用坚果云同步：`AdventurersPouch-nut-cloud-版本号.apk`
 - 用 Google Drive 同步：`AdventurersPouch-google-cloud-版本号.apk`
 
-0.49.0 及以前的安装包叫 `AdventurersPouch-cn-版本号.apk` 和 `AdventurersPouch-direct-版本号.apk`，是同两个 App。改名以后头两次发布，同一个包会再按旧名字放一份，给旧版 App 的“检查更新”找；自己下载的话选新名字那个就行。
+0.49.0 及以前的安装包叫 `AdventurersPouch-cn-版本号.apk` 和 `AdventurersPouch-direct-版本号.apk`，是同两个 App。0.49.1 那一次同一个包也按旧名字放了一份，给旧版 App 的“检查更新”找；以后只有新名字。装着 0.49.0 及以前版本的，从发布页装一次新名字的包，以后就能在 App 里点“检查更新”了。
 
 两个是不同的 App，各装各的；装在同一种的旧版本上面，手机上原来的东西都留着。
 
@@ -77,7 +77,7 @@ Each package carries the licences and notices of the open-source software WowPoc
 - Syncs through Google Drive: `AdventurersPouch-google-cloud-version.apk`
 - Syncs through Jianguoyun: `AdventurersPouch-nut-cloud-version.apk`
 
-Up to 0.49.0 the packages were named `AdventurersPouch-direct-version.apk` and `AdventurersPouch-cn-version.apk`: the same two apps. The first two releases under the new names carry each package under its former name too, for the update check of earlier versions; when you download one yourself, take the one with the new name.
+Up to 0.49.0 the packages were named `AdventurersPouch-direct-version.apk` and `AdventurersPouch-cn-version.apk`: the same two apps. 0.49.1 also carried each package under its former name, for the update check of earlier versions; later releases carry only the new names. On 0.49.0 or earlier, install a package with the new name from this page once, and "Check for updates" works from then on.
 
 They are two separate apps; installed over an earlier version of the same kind, everything on the phone stays.
 
